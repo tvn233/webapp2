@@ -1,0 +1,15 @@
+0:0:0:0:0:0:0:1 - - [25/Aug/2026:16:00:01 +0700] "GET /baichuong2 HTTP/1.1" 404 605
+0:0:0:0:0:0:0:1 - - [25/Aug/2026:16:00:01 +0700] "GET /favicon.ico HTTP/1.1" 404 605
+0:0:0:0:0:0:0:1 - - [25/Aug/2026:16:00:13 +0700] "GET /baichuong2 HTTP/1.1" 404 605
+0:0:0:0:0:0:0:1 - - [25/Aug/2026:16:00:13 +0700] "GET /favicon.ico HTTP/1.1" 404 605
+0:0:0:0:0:0:0:1 - - [25/Aug/2026:17:34:44 +0700] "GET /baichuong2 HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [25/Aug/2026:17:34:44 +0700] "GET /baichuong2/ HTTP/1.1" 200 2969
+0:0:0:0:0:0:0:1 - - [25/Aug/2026:17:34:44 +0700] "GET /baichuong2/styles/survey.css HTTP/1.1" 200 1986
+0:0:0:0:0:0:0:1 - - [25/Aug/2026:17:34:44 +0700] "GET /baichuong2/images/Murach_image.jpg HTTP/1.1" 200 20940
+0:0:0:0:0:0:0:1 - - [25/Aug/2026:17:34:44 +0700] "GET /favicon.ico HTTP/1.1" 404 605
+0:0:0:0:0:0:0:1 - - [25/Aug/2026:17:34:57 +0700] "POST /baichuong2/survey HTTP/1.1" 200 921
+0:0:0:0:0:0:0:1 - - [25/Aug/2026:17:57:37 +0700] "GET /baichuong2 HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [25/Aug/2026:17:57:37 +0700] "GET /baichuong2/ HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [25/Aug/2026:17:57:37 +0700] "GET /baichuong2/styles/survey.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [25/Aug/2026:17:57:37 +0700] "GET /baichuong2/images/Murach_image.jpg HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [25/Aug/2026:17:57:52 +0700] "POST /baichuong2/survey HTTP/1.1" 200 921
